@@ -6,14 +6,14 @@
             "bin": [
                 "audd.exe"
             ],
-            "hash": "c0cffa0441b6ccda1429a2a62b9949fda3acdb0027b9c421b752c784b7c45588"
+            "hash": "5d0d5533db023c952182215c8397adf58d413b229c2c248c2929f44c02758153"
         },
         "arm64": {
             "url": "https://github.com/AudDMusic/audd-cli/releases/download/v0.2.0/audd_0.2.0_windows_arm64.zip",
             "bin": [
                 "audd.exe"
             ],
-            "hash": "759bcb2820a1fbec5e4168e997a61d8cad897f0d66f2e2d3fa74fe5678c22fea"
+            "hash": "1e2d824c95ec6003bef1d23bca8360cf3ca481832cfd26db3320cef770dea4dc"
         }
     },
     "homepage": "https://audd.io",
