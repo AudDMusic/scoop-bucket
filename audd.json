@@ -1,19 +1,19 @@
 {
-    "version": "0.1.4",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AudDMusic/audd-cli/releases/download/v0.1.4/audd_0.1.4_windows_amd64.zip",
+            "url": "https://github.com/AudDMusic/audd-cli/releases/download/v0.2.0/audd_0.2.0_windows_amd64.zip",
             "bin": [
                 "audd.exe"
             ],
-            "hash": "ecd44d56f62bf97e8b8357231d425366b028359f2b39156d3bd34f3f59cba9ec"
+            "hash": "c0cffa0441b6ccda1429a2a62b9949fda3acdb0027b9c421b752c784b7c45588"
         },
         "arm64": {
-            "url": "https://github.com/AudDMusic/audd-cli/releases/download/v0.1.4/audd_0.1.4_windows_arm64.zip",
+            "url": "https://github.com/AudDMusic/audd-cli/releases/download/v0.2.0/audd_0.2.0_windows_arm64.zip",
             "bin": [
                 "audd.exe"
             ],
-            "hash": "62eee21106fd3ee28ebc4db0a17c82a1b0e46d8575f4914ee9850b770277ecee"
+            "hash": "759bcb2820a1fbec5e4168e997a61d8cad897f0d66f2e2d3fa74fe5678c22fea"
         }
     },
     "homepage": "https://audd.io",
